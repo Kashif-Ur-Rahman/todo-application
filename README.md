@@ -14,7 +14,9 @@ A static, responsive Todo Application built with semantic HTML5 and CSS3 as part
 ## Project Structure
 
 todo-application/
+
 ├── index.html
 ├── css/
 │ └── style.css
 └── README.md
+
